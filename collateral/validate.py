@@ -78,6 +78,19 @@ for fn in ('people.json', 'relationships.json', 'notes.json'):
         for m in rx.finditer(text): err(f'{fn}: looks like a {what}: {m.group(0)!r}')
 for d in nj['dedupe']:
     if d['existing'] not in tree: err(f'dedupe target {d["existing"]} not in tree')
+# Living and possibly-living people carry name and year only: no full dates, no place, no story.
+# This rule was stated in COLLATERAL_MERGE.md from the first pass but was never actually checked here.
+byid = {p['id']: p for p in people}
+for n in nj['notes']:
+    if not n.get('possiblyLiving'): continue
+    for pid in n['people']:
+        p = byid.get(pid)
+        if not p: continue
+        if len(p.get('born') or '') > 4: err(f'{pid}: possibly living, so the birth must be a year only, not {p["born"]!r}')
+        if (p.get('died') or '') not in ('', '(living)') and len(p['died']) > 4:
+            err(f'{pid}: possibly living, so the death must be a year only, not {p["died"]!r}')
+        if p.get('place'): err(f'{pid}: possibly living, so no place may be recorded ({p["place"]!r})')
+        if p.get('story') or p.get('deathPlace'): err(f'{pid}: possibly living, so no story or death place may be recorded')
 
 if errors:
     print('\n'.join(errors)); print(f'FAILED: {len(errors)} problem(s)'); sys.exit(1)
