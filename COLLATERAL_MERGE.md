@@ -2,9 +2,18 @@
 
 Branch `claude/collateral-merge`. Nothing on `main` was changed, and `app.js` is untouched.
 
-## Read this first: the sources the task described are not in this repo
+> **Update (18 Dec 2026).** The merge is on `main` (commit `4b16949`). All **12 conflicts below are now
+> resolved** — see **[`COLLATERAL_RULINGS.md`](COLLATERAL_RULINGS.md)** for the ruling on each, with the
+> passage it rests on. The section "Read this first" below is **out of date**: the book scan, a transcript of
+> its genealogy section, and the obituary captures all exist on Matthew's machine under `~/ancestry/`, and
+> the genealogy section is what settled the twelve. The staged files have been rebuilt accordingly:
+> 159 people (five invented infants deleted, one duplicate merged), 27 confirmed, **0 open conflicts**.
 
-The task was to merge "~395 collateral people from the family book already in this repo, plus relatives named in the obituaries." That material is not here. This repo is only the **built site** (`app.js` plus HTML). There is no README, no CLAUDE.md, no build source and no tests. The evidence index inside `app.js` points to the real sources, but they live in your local build folder (`C:\Users\matth\family-thread-site`), not in Git:
+## ~~Read this first: the sources the task described are not in this repo~~ (superseded — they were found)
+
+The task was to merge "~395 collateral people from the family book already in this repo, plus relatives named in the obituaries." That material is not here. This repo is only the **built site** (`app.js` plus HTML). There is no README, no CLAUDE.md, no build source and no tests. The evidence index inside `app.js` points to the real sources. They are **not** in the build folder; they
+are under `~/ancestry/` (`ancestry/evidence/books/`, `ancestry/book/`, `ancestry/evidence/obituaries/`),
+including a transcript of the genealogy section and a parsed `book-people.json` of 395 people:
 
 - `books/tellas-about-ourselves-1991.pdf`: the full 209-page book scan. Its genealogy section is almost certainly where the ~395 people are.
 - `obituaries/*.txt`: text captures of the Bill, Carole, Doug and Mae obituaries.
@@ -43,7 +52,17 @@ Treat this as a first pass, not the full merge. To finish the job, commit the bo
 - **Calendar coverage:** every one of the 190 calendar names is either added, matched to an existing person, or used as a relationship source. The one exception is deliberately left out (see below).
 - **Dates:** new records carry the **year only**. Each note quotes the full calendar date. Where the calendar overlaps people already verified in the tree, its day is often off by one or two. One date has a full day because the Adjutant General report confirms it independently: George Godert, 27 May 1864.
 
-## Conflicts that need your judgment
+## Conflicts that needed your judgment — all 12 now resolved
+
+Each is answered in [`COLLATERAL_RULINGS.md`](COLLATERAL_RULINGS.md) from the book's genealogy section, and
+the answers are recorded in `collateral/notes.json`. Short version: 1 → 11 Aug 1940. 2 → John II's son.
+3 → six children; the 1927 "Marjorie" is Clyde's daughter, not Allie's, and there was no 1921 infant.
+4 → eight children; "Ida F." is John Louis's third wife. 5 → both dates stand, she did marry at 14.
+6 → yes, the same bride both times. 7 → 31 Dec 1862. 8 → 20 Jun 1898. 9 → the 1849 entry is her birth.
+10 → the 1918 entry is her death. 11 → the extracted calendar days are unusable; the book wins.
+12 → "n." is a garbled "m." (married), not "inf." — five infant records were deleted.
+
+The original list, for reference:
 
 1. **Ray Tellas's death:** the calendar says 3 Aug 1940; the book claim and the racing source say 11 Aug 1940. The calendar has a suspicious cluster of "3 August" dates.
 2. **George F. Tellas (b. Oct 1896)** can't be Charlie and Sarah's son, because William McKinley was born to them on 1 Jan 1897. Whose son is he: Jerry's or John II's?
@@ -76,7 +95,8 @@ Treat this as a first pass, not the full merge. To finish the job, commit the bo
 ## Validation run
 
 - There is no existing test suite or validation in this repo.
-- `python3 collateral/validate.py` → `OK: 165 people, 49 relationships, 165 notes, 8 dedupe matches; all checks passed`. It was also checked against injected errors (a street address, an over-precise date, a dangling parent) and caught all three.
+- `python3 collateral/validate.py` → `OK: 159 people, 50 relationships, 159 notes, 8 dedupe matches; all checks passed` (was 165/49/165 before the rulings). It was also checked against injected errors (a street address, an over-precise date, a dangling parent) and caught all three.
+- Two bugs in `collateral/` were fixed while applying the rulings: `build.py` wrote JSON without an encoding, so running it on Windows corrupted every curly quote; and `validate.py` did not actually enforce the privacy rule promised below. Both are fixed, and the privacy check was verified against a planted violation.
 - `node --check app.js` passes (`app.js` itself is unchanged).
 
 ## Suggested next steps

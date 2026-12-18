@@ -342,11 +342,11 @@
    "type": "spouse",
    "a": "allen-chitwood",
    "b": "faye-chitwood",
-   "date": "",
-   "confidence": "likely",
+   "date": "1938",
+   "confidence": "confirmed",
    "statedInSource": true,
-   "verdict": "book",
-   "note": "Couple named together in one calendar entry.",
+   "verdict": "confirmed",
+   "note": "Couple named together in one calendar entry. RULING (conflict 12): the calendar entry behind this link begins “n.” or “in.”, which is a garbled “m.” (married), not “inf.” (infant). It records this couple’s marriage. The first pass also created an infant person from the same entry; that record is deleted.",
    "sources": [
     {
      "t": "Family book calendar (Hillman 1991), as embedded in app.js EVENTS: died 1938-04-28 (“n. Allen & Faye (Swango) Chitwood”)"
@@ -358,11 +358,11 @@
    "type": "spouse",
    "a": "william-e-teke",
    "b": "wilhelmina-teke",
-   "date": "",
-   "confidence": "likely",
+   "date": "1879",
+   "confidence": "confirmed",
    "statedInSource": true,
-   "verdict": "book",
-   "note": "Couple named together in one calendar entry.",
+   "verdict": "confirmed",
+   "note": "Couple named together in one calendar entry. RULING (conflict 12): the calendar entry behind this link begins “n.” or “in.”, which is a garbled “m.” (married), not “inf.” (infant). It records this couple’s marriage. The first pass also created an infant person from the same entry; that record is deleted.",
    "sources": [
     {
      "t": "Family book calendar (Hillman 1991), as embedded in app.js EVENTS: born 1879-04-21 (“n. William & Wilhelmina Teke”)"
@@ -422,11 +422,11 @@
    "type": "spouse",
    "a": "richard-herrold",
    "b": "ruth-herrold",
-   "date": "",
-   "confidence": "likely",
+   "date": "1984",
+   "confidence": "confirmed",
    "statedInSource": true,
-   "verdict": "book",
-   "note": "Couple named together in one calendar entry.",
+   "verdict": "confirmed",
+   "note": "Couple named together in one calendar entry. RULING (conflict 12): the calendar entry behind this link begins “n.” or “in.”, which is a garbled “m.” (married), not “inf.” (infant). It records this couple’s marriage. The first pass also created an infant person from the same entry; that record is deleted.",
    "sources": [
     {
      "t": "Family book calendar (Hillman 1991), as embedded in app.js EVENTS: died 1984-03-29 (“n. Richard & Ruth Herrold”)"
@@ -438,14 +438,113 @@
    "type": "spouse",
    "a": "edward-f-tellas",
    "b": "florence-tellas",
-   "date": "",
-   "confidence": "likely",
+   "date": "1928",
+   "confidence": "confirmed",
    "statedInSource": true,
-   "verdict": "book",
-   "note": "Couple named together in one calendar entry.",
+   "verdict": "confirmed",
+   "note": "Couple named together in one calendar entry. RULING (conflict 12): the calendar entry behind this link begins “n.” or “in.”, which is a garbled “m.” (married), not “inf.” (infant). It records this couple’s marriage. The first pass also created an infant person from the same entry; that record is deleted.",
    "sources": [
     {
      "t": "Family book calendar (Hillman 1991), as embedded in app.js EVENTS: born 1928-08-28 (“n. Edward & Florence Tellas”)"
+    }
+   ]
+  },
+  {
+   "id": "rel-spouse-wmck-allie",
+   "type": "spouse",
+   "a": "wmck",
+   "b": "allie",
+   "date": "1921-06-22",
+   "confidence": "confirmed",
+   "statedInSource": true,
+   "verdict": "confirmed",
+   "note": "RULING (conflict 12): the calendar entry behind this link begins “n.” or “in.”, which is a garbled “m.” (married), not “inf.” (infant). It records this couple’s marriage. The first pass also created an infant person from the same entry; that record is deleted. The book’s entry 124 gives the marriage as Greensburg, 22 June 1921.",
+   "sources": [
+    {
+     "t": "Family book calendar (Hillman 1991), as embedded in app.js EVENTS: born 1921-06-21 (“n. William & A l l i e (Thackery) Tellas”)"
+    },
+    {
+     "t": "Family book (Hillman 1991), genealogy section entry 124: “WILLIAM McKINLEY TELLAS ... m. Greensburg, Indiana, 22 June 1921, ALLIE MAE THACKERY”"
+    }
+   ]
+  },
+  {
+   "id": "rel-spouse-francis-maurer-margie-maurer",
+   "type": "spouse",
+   "a": "francis-maurer",
+   "b": "margie-maurer",
+   "date": "1941-10-25",
+   "confidence": "confirmed",
+   "statedInSource": true,
+   "verdict": "confirmed",
+   "note": "RULING (conflict 3): the marriage is stated outright in the book, not inferred from a shared surname.",
+   "sources": [
+    {
+     "t": "Family book (Hillman 1991), genealogy section entry 1241: “m. Marshall, Michigan, 25 October 1941, FRANCIS \"BUG\" WILLIAM MAURER”"
+    }
+   ]
+  },
+  {
+   "id": "rel-spouse-vernon-boyles-mildred-boyles",
+   "type": "spouse",
+   "a": "vernon-boyles",
+   "b": "mildred-boyles",
+   "date": "",
+   "confidence": "confirmed",
+   "statedInSource": true,
+   "verdict": "confirmed",
+   "note": "RULING (conflict 3): the marriage is stated outright in the book, not inferred from a shared surname.",
+   "sources": [
+    {
+     "t": "Family book (Hillman 1991), genealogy section entry 1242: “MILDRED LAMOYNE TELLAS ... m., div., VERNON D. BOYLES”"
+    }
+   ]
+  },
+  {
+   "id": "rel-spouse-clare-ash-shirley-ash",
+   "type": "spouse",
+   "a": "clare-ash",
+   "b": "shirley-ash",
+   "date": "1946-01-01",
+   "confidence": "confirmed",
+   "statedInSource": true,
+   "verdict": "confirmed",
+   "note": "RULING (conflict 3): the marriage is stated outright in the book, not inferred from a shared surname.",
+   "sources": [
+    {
+     "t": "Family book (Hillman 1991), genealogy section entry 1243: “m. near Letts, Indiana, 1 January 1946, CLARE AUSTIN ASH II”"
+    }
+   ]
+  },
+  {
+   "id": "rel-spouse-richard-buell-betty-buell",
+   "type": "spouse",
+   "a": "richard-buell",
+   "b": "betty-buell",
+   "date": "",
+   "confidence": "confirmed",
+   "statedInSource": true,
+   "verdict": "confirmed",
+   "note": "RULING (conflict 3): the marriage is stated outright in the book, not inferred from a shared surname.",
+   "sources": [
+    {
+     "t": "Family book (Hillman 1991), genealogy section entry 1244: “m. Decatur co., Indiana, CHARLES \"DICK\" RICHARD BUELL”"
+    }
+   ]
+  },
+  {
+   "id": "rel-spouse-earl-williams-marjorie-williams",
+   "type": "spouse",
+   "a": "earl-williams",
+   "b": "marjorie-williams",
+   "date": "1947-05-25",
+   "confidence": "confirmed",
+   "statedInSource": true,
+   "verdict": "confirmed",
+   "note": "RULING (conflict 3): the marriage is stated outright in the book, not inferred from a shared surname.",
+   "sources": [
+    {
+     "t": "Family book (Hillman 1991), genealogy section entry 1271: “m. Thompsonville, Michigan, 25 May 1947, CLARENCE \"EARL\" EARL WILLIAMS”"
     }
    ]
   },
@@ -512,54 +611,6 @@
      "t": "app.js STORIES[mae] (retold from records/obituary): “Widowed in 1982, she remarried George Anglin”"
     }
    ]
-  },
-  {
-   "id": "rel-parent-suggested-john1-dora-tellas",
-   "type": "parent-suggested",
-   "a": "john1",
-   "b": "dora-tellas",
-   "date": "",
-   "confidence": "uncertain",
-   "statedInSource": false,
-   "verdict": "open",
-   "note": "Suggested by surname, a “II” suffix or dates only. No passage in the repo states it, so it is NOT set in father/mother. Check against the book’s genealogy section before linking.",
-   "sources": []
-  },
-  {
-   "id": "rel-parent-suggested-john1-alice-tellas",
-   "type": "parent-suggested",
-   "a": "john1",
-   "b": "alice-tellas",
-   "date": "",
-   "confidence": "uncertain",
-   "statedInSource": false,
-   "verdict": "open",
-   "note": "Suggested by surname, a “II” suffix or dates only. No passage in the repo states it, so it is NOT set in father/mother. Check against the book’s genealogy section before linking.",
-   "sources": []
-  },
-  {
-   "id": "rel-parent-suggested-john1-margaret-may-tellas",
-   "type": "parent-suggested",
-   "a": "john1",
-   "b": "margaret-may-tellas",
-   "date": "",
-   "confidence": "uncertain",
-   "statedInSource": false,
-   "verdict": "open",
-   "note": "Suggested by surname, a “II” suffix or dates only. No passage in the repo states it, so it is NOT set in father/mother. Check against the book’s genealogy section before linking.",
-   "sources": []
-  },
-  {
-   "id": "rel-parent-suggested-john1-william-t-tellas",
-   "type": "parent-suggested",
-   "a": "john1",
-   "b": "william-t-tellas",
-   "date": "",
-   "confidence": "uncertain",
-   "statedInSource": false,
-   "verdict": "open",
-   "note": "Suggested by surname, a “II” suffix or dates only. No passage in the repo states it, so it is NOT set in father/mother. Check against the book’s genealogy section before linking.",
-   "sources": []
   },
   {
    "id": "rel-parent-suggested-henry-swango-1-henry-swango-2",
@@ -662,18 +713,6 @@
    "type": "parent-suggested",
    "a": "w26999715",
    "b": "anna-godert",
-   "date": "",
-   "confidence": "uncertain",
-   "statedInSource": false,
-   "verdict": "open",
-   "note": "Suggested by surname, a “II” suffix or dates only. No passage in the repo states it, so it is NOT set in father/mother. Check against the book’s genealogy section before linking.",
-   "sources": []
-  },
-  {
-   "id": "rel-parent-suggested-w26999715-mary-godert",
-   "type": "parent-suggested",
-   "a": "w26999715",
-   "b": "mary-godert",
    "date": "",
    "confidence": "uncertain",
    "statedInSource": false,
